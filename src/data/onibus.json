@@ -1,0 +1,8 @@
+[
+  { "id": 1, "tipo": "municipal", "linha": "Centro ⇄ Bairro Novo", "destino": "Bairro Novo", "saidas": ["06:30", "08:00", "11:30", "14:00", "17:30"], "dias": "Seg a Sáb" },
+  { "id": 2, "tipo": "municipal", "linha": "Centro ⇄ Bairro Alto", "destino": "Bairro Alto", "saidas": ["07:00", "10:00", "13:00", "16:00", "18:30"], "dias": "Seg a Sáb" },
+  { "id": 3, "tipo": "municipal", "linha": "Circular Escolar", "destino": "Escolas do Centro", "saidas": ["06:45", "11:15", "17:00"], "dias": "Seg a Sex" },
+  { "id": 4, "tipo": "intermunicipal", "linha": "Ipaba ⇄ Ipatinga", "destino": "Ipatinga", "saidas": ["05:30", "09:00", "13:30", "17:00"], "dias": "Todos os dias" },
+  { "id": 5, "tipo": "intermunicipal", "linha": "Ipaba ⇄ Governador Valadares", "destino": "Governador Valadares", "saidas": ["06:00", "12:00", "16:30"], "dias": "Seg a Sáb" },
+  { "id": 6, "tipo": "intermunicipal", "linha": "Ipaba ⇄ Belo Horizonte", "destino": "Belo Horizonte", "saidas": ["22:00"], "dias": "Todos os dias" }
+]
